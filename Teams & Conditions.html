@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms & Conditions — Honey Money | Game Corner Universe</title>
+  <meta name="description" content="Official Terms and Conditions for Honey Money (Game Corner Universe) - honeymoney.kesug.com" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: '#0F172A',
+            sage: '#059669',
+            beige: '#CBD5E1',
+            terracotta: '#EA580C',
+            cream: '#F1F5F9',
+            ink: '#090D16',
+            honey: '#F59E0B',
+            royal: '#4F46E5',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+      background-color: #F1F5F9;
+      color: #090D16;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sharp-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(203, 213, 225, 0.85);
+      box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sharp-card:hover {
+      box-shadow: 0 14px 30px -8px rgba(15, 23, 42, 0.10);
+    }
+
+    .card-sheen {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card-sheen::after {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -75%;
+      width: 50%;
+      height: 200%;
+      background: linear-gradient(
+        115deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.04) 45%,
+        rgba(255, 255, 255, 0.15) 50%,
+        rgba(255, 255, 255, 0.04) 55%,
+        transparent 100%
+      );
+      transform: rotate(18deg);
+      animation: sheenSweep 6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes sheenSweep {
+      0%, 55% { left: -75%; }
+      100% { left: 145%; }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-40 bg-gradient-to-r from-[#0B1120] via-[#0F172A] to-[#1E293B] text-white border-b border-white/10 shadow-lg">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <a href="https://honeymoney.kesug.com" class="flex items-center gap-2.5 group">
+        <div class="w-10 h-10 rounded-xl bg-white/10 border border-honey/40 flex items-center justify-center shrink-0 shadow-inner group-hover:scale-105 transition">
+          <i class="fa-solid fa-coins text-honey text-base"></i>
+        </div>
+        <div>
+          <span class="font-extrabold text-sm sm:text-base tracking-tight text-white block leading-tight">Honey Money</span>
+          <span class="text-[10px] font-mono text-honey tracking-widest uppercase font-semibold block">GAME CORNER UNIVERSE</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2">
+        <!-- Language Toggle -->
+        <div class="bg-white/10 border border-white/15 rounded-xl p-0.5 flex items-center text-[11px] font-bold">
+          <button type="button" id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1.5 rounded-lg bg-honey text-ink transition">EN</button>
+          <button type="button" id="langBtnBn" onclick="setLanguage('bn')" class="px-2.5 py-1.5 rounded-lg text-slate-200 hover:text-white transition">বাংলা</button>
+        </div>
+
+        <a href="https://honeymoney.kesug.com" class="bg-white/10 hover:bg-white/20 border border-white/15 text-white text-xs font-bold px-3 py-2 rounded-xl flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-arrow-left text-[11px]"></i>
+          <span class="hidden sm:inline" data-i18n="backToApp">Open App</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="card-sheen bg-gradient-to-br from-[#090E1A] via-[#0F172A] to-[#1E293B] text-white relative overflow-hidden border-b border-white/10">
+    <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-terracotta/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-honey/15 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto px-4 py-12 sm:py-16 relative z-10 text-center">
+      <div class="inline-flex items-center gap-2 bg-white/10 border border-honey/35 rounded-full px-3.5 py-1 text-[11px] font-mono font-bold text-honey uppercase tracking-wider mb-4">
+        <i class="fa-solid fa-file-contract"></i>
+        <span data-i18n="heroBadge">User Agreement & Platform Rules</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white" data-i18n="heroTitle">Terms & Conditions</h1>
+      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed" data-i18n="heroSubtitle">
+        Please read these Terms & Conditions carefully before using <strong class="text-white">Honey Money (Game Corner Universe)</strong> at <span class="font-mono text-honey">honeymoney.kesug.com</span>.
+      </p>
+
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5 text-xs font-mono">
+        <span class="bg-white/10 border border-white/15 px-3 py-1.5 rounded-xl text-slate-200">
+          <i class="fa-regular fa-calendar text-honey mr-1.5"></i><span data-i18n="effectiveDate">Effective: December 31, 2026</span>
+        </span>
+        <span class="bg-white/10 border border-white/15 px-3 py-1.5 rounded-xl text-slate-200">
+          <i class="fa-solid fa-globe text-emerald-400 mr-1.5"></i>honeymoney.kesug.com
+        </span>
+        <span class="bg-white/10 border border-white/15 px-3 py-1.5 rounded-xl text-slate-200">
+          <i class="fa-solid fa-scale-balanced text-sky-400 mr-1.5"></i><span data-i18n="fairUse">Fair Play Policy</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-8 sm:py-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+    <!-- Sidebar Quick Navigation -->
+    <aside class="lg:col-span-4 lg:sticky lg:top-20 space-y-4">
+      <div class="sharp-card rounded-2xl p-4">
+        <h2 class="font-extrabold text-xs uppercase tracking-wider text-forest mb-3 flex items-center gap-2">
+          <i class="fa-solid fa-list-ul text-terracotta"></i>
+          <span data-i18n="tocTitle">Quick Navigation</span>
+        </h2>
+        <nav class="space-y-1 text-xs font-semibold text-slate-600">
+          <a href="#acceptance" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav1">1. Acceptance of Terms</a>
+          <a href="#eligibility" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav2">2. Eligibility & Accounts</a>
+          <a href="#tasks" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav3">3. Tasks & Proof Verification</a>
+          <a href="#coins" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav4">4. Coins, Exchange & Bonuses</a>
+          <a href="#withdrawals" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav5">5. Withdrawals & Payout Rules</a>
+          <a href="#prohibited" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav6">6. Prohibited Activities & Bans</a>
+          <a href="#games" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav7">7. Spin, Games & External Links</a>
+          <a href="#liability" class="block px-3 py-2 rounded-xl hover:bg-cream hover:text-forest transition" data-i18n="nav8">8. Liability & Term Updates</a>
+          <a href="#contact" class="block px-3 py-2 rounded-xl bg-terracotta/10 text-terracotta font-bold hover:bg-terracotta/15 transition" data-i18n="nav9">9. Contact Us</a>
+        </nav>
+      </div>
+
+      <!-- Quick Support Box -->
+      <div class="card-sheen bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white rounded-2xl p-4 shadow-lg border border-white/10 space-y-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-honey/20 text-honey flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm" data-i18n="needHelp">Need Support?</h3>
+            <p class="text-[11px] text-slate-300" data-i18n="needHelpSub">Reach our admin team directly</p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-2 text-xs">
+          <a href="https://t.me/gcuadmin" target="_blank" rel="noopener noreferrer" class="w-full bg-white/10 hover:bg-white/20 border border-white/15 px-3 py-2 rounded-xl flex items-center justify-between transition">
+            <span><i class="fa-brands fa-telegram text-sky-400 mr-2"></i>t.me/gcuadmin</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-300"></i>
+          </a>
+          <a href="https://t.me/honeymoney_earn" target="_blank" rel="noopener noreferrer" class="w-full bg-gradient-to-r from-terracotta to-honey text-ink font-bold px-3 py-2 rounded-xl flex items-center justify-between transition hover:opacity-95">
+            <span><i class="fa-solid fa-users mr-2"></i><span data-i18n="joinTgBtn">Join Telegram Channel</span></span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Terms Sections -->
+    <div class="lg:col-span-8 space-y-5">
+
+      <!-- 1. Acceptance of Terms -->
+      <article id="acceptance" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-forest/10 text-forest flex items-center justify-center font-mono font-bold text-sm shrink-0">01</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s1Title">Acceptance of Terms</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-2.5" data-i18n="s1Body">
+          <p>
+            By accessing or using <strong>Honey Money — Game Corner Universe</strong> (<span class="font-mono text-forest">honeymoney.kesug.com</span>), signing in via Google or Email, completing tasks, or requesting payouts, you agree to be legally bound by these Terms &amp; Conditions and our Privacy Policy.
+          </p>
+          <p>
+            If you do not agree with any part of these terms, you must immediately stop using the platform.
+          </p>
+        </div>
+      </article>
+
+      <!-- 2. Eligibility & Account Registration -->
+      <article id="eligibility" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-sage/12 text-sage flex items-center justify-center font-mono font-bold text-sm shrink-0">02</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s2Title">Eligibility &amp; Account Rules</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-2.5" data-i18n="s2Body">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li><strong>Age Requirement:</strong> You must be at least 13 years old (or the legal age of digital consent in your jurisdiction) to register and use Honey Money.</li>
+            <li><strong>One Account Per User:</strong> Each individual is permitted to maintain only <strong>one active account</strong>. Creating multiple accounts using different emails or devices to farm bonuses or referrals is strictly prohibited.</li>
+            <li><strong>Account Security:</strong> You are responsible for safeguarding your login credentials (Email/Password or Google account) and all activities carried out under your account.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 3. Tasks & Proof Verification -->
+      <article id="tasks" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-terracotta/12 text-terracotta flex items-center justify-center font-mono font-bold text-sm shrink-0">03</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s3Title">Tasks, Proof Submissions &amp; Review</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-3" data-i18n="s3Body">
+          <p>Honey Money offers rewards for completing App Download tasks, Social Media Follow tasks, Website Visits, and Video Tasks. All task participants must follow these rules:</p>
+          <ul class="space-y-2">
+            <li class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+              <strong class="text-forest block mb-0.5"><i class="fa-solid fa-list-check text-terracotta mr-1.5"></i>Follow Official Instructions:</strong>
+              Before starting any task, you must carefully read the provided Rules and view the Reference Image Guides inside the task detail screen.
+            </li>
+            <li class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+              <strong class="text-forest block mb-0.5"><i class="fa-solid fa-camera text-sage mr-1.5"></i>Authentic Screenshot Proof:</strong>
+              You may submit 1 to 3 genuine, unedited screenshots (and up to a 100-word description for Video tasks). Submitting cropped, altered, reused, or fake screenshots will result in automatic rejection and potential account suspension.
+            </li>
+            <li class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+              <strong class="text-forest block mb-0.5"><i class="fa-solid fa-user-shield text-royal mr-1.5"></i>Admin Verification Authority:</strong>
+              All submissions enter a <em>Pending</em> state and are manually verified by Admins. Admin approval or rejection decisions are final.
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 4. Coins, Exchange Rates & Bonuses -->
+      <article id="coins" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-600 flex items-center justify-center font-mono font-bold text-sm shrink-0">04</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s4Title">Virtual Coins, Exchange Rates &amp; Bonuses</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-3" data-i18n="s4Body">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono">
+            <div class="bg-forest text-white rounded-xl p-3.5 border border-white/10">
+              <span class="text-[10px] text-honey uppercase block">BDT Conversion Rate</span>
+              <span class="text-base font-bold">1,000 Coins = ৳10.00</span>
+              <span class="text-[11px] text-slate-300 block mt-0.5">(100 Coins = ৳1.00)</span>
+            </div>
+            <div class="bg-forest text-white rounded-xl p-3.5 border border-white/10">
+              <span class="text-[10px] text-honey uppercase block">USD / USDT Rate</span>
+              <span class="text-base font-bold">৳130.00 = $1.00 USD</span>
+              <span class="text-[11px] text-slate-300 block mt-0.5">(13,000 Coins = $1.00)</span>
+            </div>
+          </div>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li><strong>Minimum Exchange:</strong> A minimum of <strong>10 Coins</strong> is required per Coin-to-BDT or Coin-to-USD exchange transaction.</li>
+            <li><strong>No Real-World Value Prior to Payout:</strong> Coins in your wallet are virtual reward points with no cash value until converted and approved through a valid withdrawal request.</li>
+            <li><strong>Bonuses &amp; Referrals:</strong> Daily Check-in bonuses operate on a strict 24-hour cooldown. Welcome bonuses, Progress Bar milestone rewards, and Referral bonuses are subject to change at the administrator's discretion. Self-referrals (using your own referral code or fake accounts) are strictly forbidden.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 5. Withdrawals & Payout Rules -->
+      <article id="withdrawals" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-sage/12 text-sage flex items-center justify-center font-mono font-bold text-sm shrink-0">05</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s5Title">Withdrawals &amp; Payout Terms</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-2.5" data-i18n="s5Body">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li><strong>Currency Separation:</strong> Before withdrawing, you must exchange your Coins into the matching currency—<strong>BDT (৳)</strong> for Phone Number methods (e.g., bKash, Nagad, Rocket) or <strong>USD/USDT ($)</strong> for Gmail / User ID crypto methods.</li>
+            <li><strong>Minimum Limits:</strong> Every payment method enforces a minimum withdrawal amount set by the Admin. Requests below the minimum will not be processed.</li>
+            <li><strong>Accurate Payment Details:</strong> You are solely responsible for providing the correct recipient Number/Gmail/User ID and Account Type (Personal, Agent, or Merchant). Honey Money is not liable for funds sent to an incorrect account entered by you.</li>
+            <li><strong>Verification &amp; Refunds:</strong> Withdrawals undergo manual verification to prevent fraud. If a valid withdrawal request is rejected by the Admin, the deducted balance is refunded to your wallet (unless your account is banned for severe policy violations).</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 6. Prohibited Activities & Account Termination -->
+      <article id="prohibited" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24 border-l-4 border-l-terracotta">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-red-50 text-red-600 flex items-center justify-center font-mono font-bold text-sm shrink-0">06</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s6Title">Prohibited Conduct &amp; Termination</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-2.5" data-i18n="s6Body">
+          <p>The following actions are strictly prohibited and will result in immediate account suspension and forfeiture of all Coins, BDT, and USD balances:</p>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>Using VPNs, proxies, bots, auto-clickers, emulators, or automated scripts to manipulate tasks, games, or ad impressions.</li>
+            <li>Submitting forged, Photoshopped, duplicate, or another user's screenshots as task proof.</li>
+            <li>Unfollowing social media channels, unsubscribing from video channels, or uninstalling required apps immediately after receiving task approval.</li>
+            <li>Attempting to exploit bugs, manipulate Firebase database endpoints, or harass support staff.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 7. Spin & Game Zone, External Links & Ads -->
+      <article id="games" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-royal/12 text-royal flex items-center justify-center font-mono font-bold text-sm shrink-0">07</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s7Title">Spin &amp; Game Zone, Ads &amp; External Links</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-2" data-i18n="s7Body">
+          <p>
+            Our platform features embedded HTML5/external games (Spin &amp; Game Zone), third-party advertisements, and links to external apps, social pages, and videos.
+          </p>
+          <p>
+            Honey Money does not own or control external websites or third-party ad networks. Your interaction with external apps, websites, or advertisements is completely at your own risk and governed by their respective terms and privacy policies.
+          </p>
+        </div>
+      </article>
+
+      <!-- 8. Limitation of Liability & Modifications -->
+      <article id="liability" class="sharp-card rounded-2xl p-5 sm:p-6 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-9 h-9 rounded-xl bg-forest/10 text-forest flex items-center justify-center font-mono font-bold text-sm shrink-0">08</span>
+          <h2 class="font-extrabold text-lg text-forest" data-i18n="s8Title">Disclaimers, Liability &amp; Changes</h2>
+        </div>
+        <div class="text-sm text-slate-600 leading-relaxed space-y-2" data-i18n="s8Body">
+          <p>
+            Honey Money is provided on an <em>"AS IS"</em> and <em>"AS AVAILABLE"</em> basis. While we strive for uninterrupted uptime, we do not guarantee that the platform will be completely free from technical glitches, server downtime, or third-party service interruptions.
+          </p>
+          <p>
+            We reserve the right to update task rewards, exchange rates, bonus amounts, payment methods, or these Terms &amp; Conditions at any time. Continued use of the app after changes are posted constitutes your acceptance of the revised terms.
+          </p>
+        </div>
+      </article>
+
+      <!-- 9. Contact Us Section -->
+      <article id="contact" class="sharp-card rounded-2xl p-5 sm:p-6 border-2 border-forest/15 scroll-mt-24">
+        <div class="flex items-center gap-3 mb-2">
+          <span class="w-9 h-9 rounded-xl bg-forest text-honey flex items-center justify-center font-mono font-bold text-sm shrink-0">09</span>
+          <div>
+            <h2 class="font-extrabold text-lg text-forest" data-i18n="s9Title">Contact Us</h2>
+            <p class="text-xs text-slate-500" data-i18n="s9Sub">For questions regarding these Terms &amp; Conditions, task disputes, or payouts, contact us:</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+          <!-- Phone -->
+          <a href="tel:+8801913196903" class="p-3.5 rounded-xl bg-slate-50 hover:bg-white border border-slate-200 hover:border-forest/30 flex items-center gap-3 transition group">
+            <div class="w-10 h-10 rounded-xl bg-sage/12 text-sage flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="min-w-0">
+              <p class="text-[10px] font-mono uppercase font-bold text-slate-400" data-i18n="cPhone">Phone Number</p>
+              <p class="font-mono font-bold text-sm text-forest truncate">01913196903</p>
+            </div>
+          </a>
+
+          <!-- Telegram Admin -->
+          <a href="https://t.me/gcuadmin" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-slate-50 hover:bg-white border border-slate-200 hover:border-forest/30 flex items-center gap-3 transition group">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/12 text-sky-600 flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+              <i class="fa-brands fa-telegram text-lg"></i>
+            </div>
+            <div class="min-w-0">
+              <p class="text-[10px] font-mono uppercase font-bold text-slate-400" data-i18n="cTgAdmin">Admin Telegram</p>
+              <p class="font-mono font-bold text-sm text-forest truncate">t.me/gcuadmin</p>
+            </div>
+          </a>
+
+          <!-- Gmail 1 -->
+          <a href="mailto:support.shedateams@gmail.com" class="p-3.5 rounded-xl bg-slate-50 hover:bg-white border border-slate-200 hover:border-forest/30 flex items-center gap-3 transition group">
+            <div class="w-10 h-10 rounded-xl bg-terracotta/12 text-terracotta flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="min-w-0">
+              <p class="text-[10px] font-mono uppercase font-bold text-slate-400" data-i18n="cEmail1">Support Gmail</p>
+              <p class="font-mono font-bold text-xs text-forest truncate">support.shedateams@gmail.com</p>
+            </div>
+          </a>
+
+          <!-- Gmail 2 -->
+          <a href="mailto:gamecorneruniverse@gmail.com" class="p-3.5 rounded-xl bg-slate-50 hover:bg-white border border-slate-200 hover:border-forest/30 flex items-center gap-3 transition group">
+            <div class="w-10 h-10 rounded-xl bg-royal/12 text-royal flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="min-w-0">
+              <p class="text-[10px] font-mono uppercase font-bold text-slate-400" data-i18n="cEmail2">Official Gmail</p>
+              <p class="font-mono font-bold text-xs text-forest truncate">gamecorneruniverse@gmail.com</p>
+            </div>
+          </a>
+
+          <!-- Join Telegram Channel -->
+          <a href="https://t.me/honeymoney_earn" target="_blank" rel="noopener noreferrer" class="sm:col-span-2 p-3.5 rounded-xl bg-gradient-to-r from-forest to-slate-800 text-white flex items-center justify-between gap-3 transition hover:opacity-95 shadow-md">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-10 h-10 rounded-xl bg-honey/20 text-honey flex items-center justify-center shrink-0">
+                <i class="fa-brands fa-telegram text-lg"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-[10px] font-mono uppercase font-bold text-honey" data-i18n="cTgChannel">Official Telegram Community</p>
+                <p class="font-mono font-bold text-xs sm:text-sm truncate">https://t.me/honeymoney_earn</p>
+              </div>
+            </div>
+            <span class="bg-honey text-ink text-xs font-extrabold px-3 py-1.5 rounded-lg shrink-0" data-i18n="joinNow">Join</span>
+          </a>
+
+          <!-- Website -->
+          <a href="https://honeymoney.kesug.com" target="_blank" rel="noopener noreferrer" class="sm:col-span-2 p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 flex items-center justify-between gap-2 transition hover:bg-emerald-100/70">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <i class="fa-solid fa-globe text-sage"></i>
+              <span class="font-mono font-bold text-xs sm:text-sm truncate">https://honeymoney.kesug.com</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-sage shrink-0"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-forest text-slate-300 border-t border-white/10 mt-10">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+      <p class="text-center sm:text-left">
+        &copy; 2026 <strong class="text-white">Honey Money</strong> &mdash; <span class="text-honey font-mono">Game Corner Universe</span>. All rights reserved.
+      </p>
+      <div class="flex items-center gap-4 font-mono">
+        <a href="https://honeymoney.kesug.com" class="hover:text-white transition">App Home</a>
+        <a href="#contact" class="hover:text-honey transition">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Language Switcher Script -->
+  <script>
+    const translations = {
+      bn: {
+        backToApp: "অ্যাপে ফিরুন",
+        heroBadge: "ব্যবহারকারীর শর্তাবলী ও নিয়মকানুন",
+        heroTitle: "টার্মস অ্যান্ড কন্ডিশনস (Terms & Conditions)",
+        heroSubtitle: '<strong class="text-white">Honey Money (Game Corner Universe)</strong> (<span class="font-mono text-honey">honeymoney.kesug.com</span>) ব্যবহার করার আগে অনুগ্রহ করে নিচের নিয়ম ও শর্তাবলী মনোযোগ দিয়ে পড়ুন।',
+        effectiveDate: "কার্যকর তারিখ: ৩১ ডিসেম্বর, ২০২৬",
+        fairUse: "ফেয়ার প্লে পলিসি",
+        tocTitle: "দ্রুত নেভিগেশন",
+        nav1: "১. শর্তাবলীর সম্মতি",
+        nav2: "২. যোগ্যতা ও অ্যাকাউন্ট নিয়ম",
+        nav3: "৩. টাস্ক ও স্ক্রিনশট যাচাই",
+        nav4: "৪. কয়েন, এক্সচেঞ্জ ও বোনাস",
+        nav5: "৫. উইথড্র ও পেমেন্ট নিয়ম",
+        nav6: "৬. নিষিদ্ধ কাজ ও ব্যান",
+        nav7: "৭. স্পিন, গেম ও বাহ্যিক লিংক",
+        nav8: "৮. দায়বদ্ধতা ও নিয়ম পরিবর্তন",
+        nav9: "৯. যোগাযোগ করুন (Contact Us)",
+        needHelp: "সাহায্য প্রয়োজন?",
+        needHelpSub: "সরাসরি এডমিনের সাথে কথা বলুন",
+        joinTgBtn: "টেলিগ্রাম চ্যানেলে জয়েন করুন",
+        s1Title: "শর্তাবলীর সম্মতি (Acceptance of Terms)",
+        s1Body: `<p><strong>Honey Money — Game Corner Universe</strong> (<span class="font-mono text-forest">honeymoney.kesug.com</span>)-এ প্রবেশ করে, Google বা Email দিয়ে লগইন করে, টাস্ক সম্পন্ন করে অথবা উইথড্র রিকোয়েস্ট পাঠিয়ে আপনি এই Terms &amp; Conditions এবং আমাদের Privacy Policy মেনে নিচ্ছেন।</p><p>আপনি যদি এই শর্তগুলোর কোনোটির সাথে একমত না হন, তবে অনুগ্রহ করে আমাদের প্ল্যাটফর্ম ব্যবহার করা থেকে বিরত থাকুন।</p>`,
+        s2Title: "যোগ্যতা ও অ্যাকাউন্ট নিয়মাবলী",
+        s2Body: `<ul class="list-disc pl-5 space-y-1.5">
+          <li><strong>বয়সসীমা:</strong> Honey Money ব্যবহার করতে আপনার বয়স কমপক্ষে ১৩ বছর (অথবা আপনার দেশের প্রচলিত ডিজিটাল সম্মতির বয়স) হতে হবে।</li>
+          <li><strong>একজনের একটি অ্যাকাউন্ট:</strong> প্রতিটি ব্যবহারকারী শুধুমাত্র <strong>একটি অ্যাকাউন্ট</strong> পরিচালনা করতে পারবেন। বোনাস বা রেফারেল পাওয়ার জন্য একাধিক অ্যাকাউন্ট তৈরি করা সম্পূর্ণ নিষিদ্ধ।</li>
+          <li><strong>অ্যাকাউন্টের নিরাপত্তা:</strong> আপনার লগইন তথ্য (ইমেইল/পাসওয়ার্ড বা গুগল অ্যাকাউন্ট) নিরাপদ রাখা আপনার দায়িত্ব।</li>
+        </ul>`,
+        s3Title: "টাস্ক, স্ক্রিনশট প্রুফ ও এডমিন যাচাই",
+        s3Body: `<p>অ্যাপ ডাউনলোড, সোশ্যাল মিডিয়া ফলো, ওয়েবসাইট ভিজিট এবং ভিডিও টাস্ক সম্পন্ন করে আয় করতে নিচের নিয়ম মানতে হবে:</p>
+          <ul class="space-y-2">
+            <li class="bg-slate-50 border border-slate-200 rounded-xl p-3"><strong class="text-forest block mb-0.5">সঠিক নিয়ম অনুসরণ:</strong> প্রতিটি কাজ শুরু করার আগে দেওয়া রুলস (Rules) এবং রেফারেন্স ইমেজ গাইড ভালোভাবে দেখে কাজ করতে হবে।</li>
+            <li class="bg-slate-50 border border-slate-200 rounded-xl p-3"><strong class="text-forest block mb-0.5">আসল স্ক্রিনশট জমা:</strong> প্রুফ হিসেবে ১টি থেকে ৩টি আসল ও এডিট ছাড়া স্ক্রিনশট (এবং ভিডিও টাস্কের ক্ষেত্রে সর্বোচ্চ ১০০ শব্দের বিবরণ) দিতে হবে। এডিট করা, পুরনো বা ভুয়া স্ক্রিনশট দিলে কাজ বাতিল এবং অ্যাকাউন্ট সাসপেন্ড করা হবে।</li>
+            <li class="bg-slate-50 border border-slate-200 rounded-xl p-3"><strong class="text-forest block mb-0.5">এডমিনের সিদ্ধান্ত চূড়ান্ত:</strong> প্রতিটি সাবমিশন এডমিন ম্যানুয়ালি যাচাই (Pending → Approved/Rejected) করেন এবং এডমিনের সিদ্ধান্তই চূড়ান্ত হিসেবে গণ্য হবে।</li>
+          </ul>`,
+        s4Title: "কয়েন, এক্সচেঞ্জ রেট ও বোনাস",
+        s4Body: `<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono">
+            <div class="bg-forest text-white rounded-xl p-3.5 border border-white/10"><span class="text-[10px] text-honey uppercase block">টাকা (BDT) এক্সচেঞ্জ রেট</span><span class="text-base font-bold">1,000 Coins = ৳10.00</span><span class="text-[11px] text-slate-300 block mt-0.5">(100 Coins = ৳1.00)</span></div>
+            <div class="bg-forest text-white rounded-xl p-3.5 border border-white/10"><span class="text-[10px] text-honey uppercase block">ডলার (USD/USDT) রেট</span><span class="text-base font-bold">৳130.00 = $1.00 USD</span><span class="text-[11px] text-slate-300 block mt-0.5">(13,000 Coins = $1.00)</span></div>
+          </div>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li><strong>সর্বনিম্ন এক্সচেঞ্জ:</strong> কয়েন থেকে BDT বা USD এক্সচেঞ্জ করতে কমপক্ষে <strong>১০ কয়েন (10 Coins)</strong> থাকতে হবে।</li>
+            <li><strong>ভার্চুয়াল কয়েন:</strong> ওয়ালেটে থাকা কয়েনগুলো শুধুমাত্র প্ল্যাটফর্ম রিওয়ার্ড পয়েন্ট, যা এক্সচেঞ্জ ও সফল উইথড্র অনুমোদনের আগে নগদ অর্থ হিসেবে গণ্য হয় না।</li>
+            <li><strong>ডেইলি বোনাস ও রেফারেল:</strong> ডেইলি চেক-ইন বোনাস প্রতি ২৪ ঘন্টা পরপর পাওয়া যায়। নিজের রেফার কোড নিজে ব্যবহার করা (Self-referral) সম্পূর্ণ নিষিদ্ধ।</li>
+          </ul>`,
+        s5Title: "উইথড্র ও পেমেন্ট নিয়মাবলী",
+        s5Body: `<ul class="list-disc pl-5 space-y-1.5">
+          <li><strong>কারেন্সি এক্সচেঞ্জ:</strong> উইথড্র করার আগে কয়েন এক্সচেঞ্জ করে মোবাইল ব্যাংকিং (Phone Number) মেথডের জন্য <strong>BDT (৳)</strong> এবং ক্রিপ্টো/USDT (Gmail বা User ID) মেথডের জন্য <strong>USD ($)</strong> ব্যালেন্সে নিতে হবে।</li>
+          <li><strong>সর্বনিম্ন লিমিট:</strong> প্রতিটি পেমেন্ট মেথডের নির্দিষ্ট সর্বনিম্ন উইথড্র সীমা (Min Taka) রয়েছে, যা পূরণ করা বাধ্যতামূলক।</li>
+          <li><strong>সঠিক নাম্বার প্রদান:</strong> উইথড্র করার সময় সঠিক নাম্বার/জিমেইল/আইডি এবং অ্যাকাউন্ট টাইপ (Personal, Agent, Merchant) দেওয়ার দায়িত্ব ব্যবহারকারীর। ভুল তথ্যের কারণে টাকা অন্যত্র চলে গেলে কর্তৃপক্ষ দায়ী থাকবে না।</li>
+          <li><strong>যাচাই ও রিফান্ড:</strong> পেমেন্ট রিকোয়েস্ট এডমিন যাচাই করে পেমেন্ট করেন। কোনো বৈধ রিকোয়েস্ট বাতিল হলে ব্যালেন্স ওয়ালেটে রিফান্ড করা হয় (নিয়ম ভঙ্গের কারণে ব্যান হওয়া অ্যাকাউন্ট ব্যতীত)।</li>
+        </ul>`,
+        s6Title: "নিষিদ্ধ কাজ ও অ্যাকাউন্ট ব্যান",
+        s6Body: `<p>নিচের যেকোনো কাজ করলে কোনো পূর্ব নোটিশ ছাড়াই অ্যাকাউন্ট স্থায়ীভাবে ব্যান করা হবে এবং সকল ব্যালেন্স বাতিল হবে:</p>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>টাস্ক, গেম বা বিজ্ঞাপনে কারচুপি করার জন্য VPN, প্রক্সি, বট, অটো-ক্লিকার বা এমুলেটর ব্যবহার করা।</li>
+            <li>ভুয়া, এডিট করা বা অন্যের স্ক্রিনশট জমা দেওয়া।</li>
+            <li>টাস্কের পেমেন্ট পাওয়ার পরপরই চ্যানেল আনফলো/আনসাবস্ক্রাইব করা বা অ্যাপ আনইনস্টল করা।</li>
+            <li>প্ল্যাটফর্মের কোনো বাগ (Bug) অপব্যবহারের চেষ্টা করা বা এডমিনের সাথে অসদাচরণ করা।</li>
+          </ul>`,
+        s7Title: "স্পিন, গেম জোন, বিজ্ঞাপন ও বাহ্যিক লিংক",
+        s7Body: `<p>আমাদের সাইটে HTML5/বাহ্যিক গেম (Spin &amp; Game Zone), থার্ড-পার্টি বিজ্ঞাপন এবং বাইরের অ্যাপ ও ওয়েবসাইটের লিংক রয়েছে।</p><p>Honey Money কোনো তৃতীয় পক্ষের ওয়েবসাইট, অ্যাপ বা বিজ্ঞাপন নেটওয়ার্ক নিয়ন্ত্রণ করে না। বাইরের কোনো লিংকে প্রবেশ করলে সম্পূর্ণ নিজ দায়িত্বে এবং তাদের নিজস্ব শর্তাবলী মেনে ব্যবহার করতে হবে।</p>`,
+        s8Title: "দায়বদ্ধতা ও শর্তাবলী পরিবর্তন",
+        s8Body: `<p>Honey Money সেবাটি <em>"যেমন আছে" (AS IS)</em> ভিত্তিতে প্রদান করা হয়। সার্ভার মেইনটেন্যান্স বা তৃতীয় পক্ষের সমস্যার কারণে সাময়িক বিঘ্নের জন্য কর্তৃপক্ষ দায়ী থাকবে না।</p><p>কর্তৃপক্ষ যেকোনো সময় টাস্ক রিওয়ার্ড, এক্সচেঞ্জ রেট, বোনাস বা এই শর্তাবলী পরিবর্তন করার অধিকার রাখে। পরিবর্তন প্রকাশের পর অ্যাপ ব্যবহার চালিয়ে যাওয়ার অর্থ আপনি নতুন শর্তে সম্মত আছেন।</p>`,
+        s9Title: "যোগাযোগ করুন (Contact Us)",
+        s9Sub: "শর্তাবলী, টাস্ক বা পেমেন্ট সংক্রান্ত যেকোনো প্রশ্নে যোগাযোগ করুন:",
+        cPhone: "ফোন নাম্বার",
+        cTgAdmin: "এডমিন টেলিগ্রাম",
+        cEmail1: "সাপোর্ট জিমেইল",
+        cEmail2: "অফিশিয়াল জিমেইল",
+        cTgChannel: "অফিশিয়াল টেলিগ্রাম চ্যানেল",
+        joinNow: "জয়েন করুন"
+      }
+    };
+
+    const originalEn = {};
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      originalEn[el.getAttribute("data-i18n")] = el.innerHTML;
+    });
+
+    function setLanguage(lang) {
+      const btnEn = document.getElementById("langBtnEn");
+      const btnBn = document.getElementById("langBtnBn");
+
+      if (lang === "bn") {
+        btnBn.className = "px-2.5 py-1.5 rounded-lg bg-honey text-ink transition";
+        btnEn.className = "px-2.5 py-1.5 rounded-lg text-slate-200 hover:text-white transition";
+        document.documentElement.lang = "bn";
+      } else {
+        btnEn.className = "px-2.5 py-1.5 rounded-lg bg-honey text-ink transition";
+        btnBn.className = "px-2.5 py-1.5 rounded-lg text-slate-200 hover:text-white transition";
+        document.documentElement.lang = "en";
+      }
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (lang === "bn" && translations.bn[key]) {
+          el.innerHTML = translations.bn[key];
+        } else if (originalEn[key]) {
+          el.innerHTML = originalEn[key];
+        }
+      });
+    }
+  </script>
+</body>
+</html>
